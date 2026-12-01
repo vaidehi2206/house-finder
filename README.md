@@ -1,1 +1,1 @@
-housefinderbc.netlify.app
+https://housefinderbc.netlify.app
